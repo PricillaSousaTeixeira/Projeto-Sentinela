@@ -72,8 +72,6 @@ Foram identicadas duas mensagens Failed password associadas à conta msfadmin e 
 
 ## 5. Resultados
 
-## 5. Resultados
-
 A auditoria permitiu:
 
 - Identificar serviços expostos na máquina de laboratório por meio do Nmap.
