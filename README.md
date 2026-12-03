@@ -72,12 +72,17 @@ Foram identicadas duas mensagens Failed password associadas à conta msfadmin e 
 
 ## 5. Resultados
 
-A auditoria permitiu 
+## 5. Resultados
 
-- identificar serviços expostos na máquina de laboratório.
-- Confirmar que o SSH estava acessível.
-- realizar duas tentativas controladas de autenticação malsucedidas.
-- Correlacionar os resultados do Medusa com os registros do servidor.
+A auditoria permitiu:
+
+- Identificar serviços expostos na máquina de laboratório por meio do Nmap.
+- Confirmar que o serviço SSH estava acessível pela porta 22.
+- Realizar duas tentativas controladas de autenticação malsucedidas utilizando o Medusa.
+- Correlacionar os resultados do Medusa com os registros de autenticação do servidor (`/var/log/auth.log`).
+- Confirmar que não houve autenticação bem-sucedida durante os testes.
+
+**Conclusão:** O laboratório demonstrou como identificar serviços expostos, realizar uma auditoria controlada de autenticação SSH e analisar registros de falhas para identificar possíveis atividades suspeitas.
 
 ## 6. Recomendações de segurança
 
