@@ -111,30 +111,34 @@ Com base nos resultados da auditoria, recomenda-se:
 
 └── README.md
 
+## 8. Escopo e Limitações
 
-## 8. Limites e escopo
+Todas as atividades foram realizadas exclusivamente em máquinas virtuais próprias, em uma rede isolada de laboratório, utilizando Kali Linux e Metasploitable 2.
 
-Todas as atividades foram realizadas excluisivamente em máquinas virtuais próprias, em uma rede isolada de laboratório.
+Este projeto tem finalidade educacional e demonstra procedimentos básicos de reconhecimento de serviços, auditoria controlada de autenticação SSH e análise de registros de segurança.
 
-Este projeto tem finalidade educacional e demonstra procedimentos básicos de reconhecimento, auditoria de autenticação
-e análise de registros de segurança
+A auditoria foi concentrada no serviço SSH, utilizando Nmap para identificação do serviço e Medusa para realizar duas tentativas controladas de autenticação malsucedidas.
 
-## 8. Evidências do Projeto
+Não houve autenticação bem-sucedida durante os testes. Nenhum sistema externo ou de terceiros foi utilizado como alvo.
+
+Os resultados estão limitados ao ambiente de laboratório e não representam uma avaliação completa de segurança de um sistema em produção.
+
+## 9. Evidências do Projeto
 
 As capturas de tela abaixo documentam as principais etapas da auditoria de segurança SSH realizada no laboratório.
 
-### 8.1 Reconhecimento de rede com Nmap
+### 9.1 Reconhecimento de rede com Nmap
 
 ![Reconhecimento Nmap](images/01-nmap-reconhecimento.png)
 
-### 8.2 Auditoria SSH com Medusa
+### 9.2 Auditoria SSH com Medusa
 
 ![Auditoria SSH com Medusa](images/02-medusa-auditoria-ssh.png)
 
-### 8.3 Registros de falhas de autenticação SSH
+### 9.3 Registros de falhas de autenticação SSH
 
 ![Logs de falhas SSH](images/03-logs-falhas-ssh.png)
 
-### 8.4 Repositório do Projeto Sentinela
+### 9.4 Repositório do Projeto Sentinela
 
 ![Repositório GitHub](images/04-github-repositorio.png)
