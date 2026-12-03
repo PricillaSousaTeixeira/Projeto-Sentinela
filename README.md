@@ -82,14 +82,17 @@ A auditoria permitiu:
 
 **Conclusão:** O laboratório demonstrou como identificar serviços expostos, realizar uma auditoria controlada de autenticação SSH e analisar registros de falhas para identificar possíveis atividades suspeitas.
 
-## 6. Recomendações de segurança
+## 6. Recomendações de Segurança
 
-- Utilizar senhas fortes e exclusivas.
-- Priorizar autenticação SSH por chaves.
-- Restringir o acesso SSH a endereços autorizados.
-- Monitorar falhas repetidas de autenticação.
-- Implementar mecanismos de limitação de tentativas.
-- Manter o sistema operacional e os serviços atualizados.
+Com base nos resultados da auditoria, recomenda-se:
+
+- Utilizar senhas fortes, exclusivas e difíceis de adivinhar.
+- Priorizar a autenticação SSH por meio de chaves criptográficas.
+- Restringir o acesso SSH a endereços IP autorizados.
+- Monitorar regularmente os registros de falhas de autenticação.
+- Implementar mecanismos de proteção contra tentativas repetidas de acesso, como ferramentas de bloqueio temporário.
+- Manter o sistema operacional e os serviços atualizados com as correções de segurança disponíveis.
+- Desabilitar serviços e portas que não sejam necessários para o funcionamento do ambiente.
 
 ## 7. Estrutura do projeto
 
