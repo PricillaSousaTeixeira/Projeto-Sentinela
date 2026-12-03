@@ -1,0 +1,14 @@
+# PROJETO SENTINELA - EVIDENCIA SSH
+
+data do teste: 1/12/2026
+origem: kali linux - 192.168.56.101
+Destino: Metasploitable 2 - 192.168.56.102
+servico: SSF - porta 22
+Ferramenta: Medusa 2.3
+
+Registros encontrados em /var/log/auth.log
+
+failed password for msfadmin from 192.168.56.101 port 44026 ssh2
+failed password for msfadmin from 192.168.56.101 port 44026 ssh2
+
+resultado: duas tentaivas de autenticacao malsucedidas

@@ -1,0 +1,3 @@
+# Medusa v.2.3 (2026-12-01 21:24:19)
+# /usr/bin/medusa -h 192.168.56.102 -u msfadmin -P wordlists/senhas-lab.txt -M ssh -t 1 -O logs/medusa-ssh.log 
+# Medusa has finished (2026-12-01 21:24:24).

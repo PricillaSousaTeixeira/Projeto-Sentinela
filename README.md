@@ -1,0 +1,114 @@
+### PROJETO SENTINELA - AUDITORIA DE SEGURANÇA SSH
+
+## 1. SOBRE O PROJETO
+
+
+O projeto Sentinela é um labolatório prático de cibersegurança desenvolvido co Kali Linux e Metasplitable 2.
+
+o Objetivo é idenfiticar servicços expostos, relaizar uma auditoria controla de autenticação SSH e analisar os
+registros gerados pelo servidor durante tentativas malsucedidas de acesso.
+
+## 2. Objetos 
+
+- identificar portas e serviços disponíveis em uma máquina de laboratório.
+- investigar o serviço SSH.
+- utilizar o Medusa para realizar testes controlados de autenticação.
+- analizar registros de falhas de autenticação.
+- identificar riscos e propor medidas de segurança
+
+## 3. Ambiente Utilizado
+
+### Componente                 Descrição
+
+Sistema de Origem               Kali Linux
+Sistema de Destino              Metasploitable 2
+Virtualização                   Oracle VirtualBox
+Reconhecimento                  Nmap
+Auditoria SSH                   Medusa 2.3
+Serviço Analisado               SSH - porta 22
+
+
+## Endereçamento do Laboratório
+
+- Kali Linux: 192.168.56.101
+- Metasploitable 2: 192.168.56.102
+
+As máquinas foram configuradas em uma rede Host-only, isolada da rede externa.
+
+## 4. Metodologia
+
+### 4.1 Reconhecimento
+
+Foi realizado um reconheciemnto de serviços com o Nmap:
+
+nmap -sV 192.168.56.102
+
+O resultado identificou 23 portas tcp abartas, incluindo o serviço SSH na porta 22.
+
+### 4.2 Analise do SSH
+
+Foi realizada uma verificação especifica da porta 22:
+nmap -p 22 -sV 192.168.56.102
+
+O serviço identificado foi OpenSSH 4.7p1.
+
+### 4.3 Auditoria controlada com Medusa
+
+Foi crianda uma wordlist contendo duas senhas ficticias para simular tentativas malsucedidas de autenticação.
+
+Comando utilizado
+
+medusa -h 192.168.56.102 -u msfadmin -p wordlist/senhas-lab.txt - M ssh -t 1 -O logs/medusa-ssh.log
+
+Foram realizadas duas tentativas, sem autenticação bem-sucedida.
+
+### 4.4 Analise dos registros
+
+No Metasploitable 2, foi consultado o arquivo:
+
+sudo grep sshd /var/log/auth.log
+
+Foram identicadas duas mensagens Failed password associadas à conta msfadmin e ao endereço de origem 192.168.56.101
+
+## 5. Resultados
+
+A auditoria permitiu 
+
+- identificar serviços expostos na máquina de laboratório.
+- Confirmar que o SSH estava acessível.
+- realizar duas tentativas controladas de autenticação malsucedidas.
+- Correlacionar os resultados do Medusa com os registros do servidor.
+
+## 6. Recomendações de segurança
+
+- Utilizar senhas fortes e exclusivas.
+- Priorizar autenticação SSH por chaves.
+- Restringir o acesso SSH a endereços autorizados.
+- Monitorar falhas repetidas de autenticação.
+- Implementar mecanismos de limitação de tentativas.
+- Manter o sistema operacional e os serviços atualizados.
+
+## 7. Estrutura do projeto
+
+
+.
+├── evidencias
+│   └── ssh-falhas-autenticacao.txt
+├── logs
+│   ├── medusa-ssh.log
+│   ├── nmap-inicial.txt
+│   └── nmap-ssh.txt
+├── relatorio
+│   └── diario-de-investigacao.md
+└── wordlists
+    └── senhas-lab.txt
+
+└── README.md
+
+
+## 8. Limites e escopo
+
+Todas as atividades foram realizadas excluisivamente em máquinas virtuais próprias, em uma rede isolada de laboratório.
+
+Este projeto tem finalidade educacional e demonstra procedimentos básicos de reconhecimento, auditoria de autenticação
+e análise de registros de segurança
