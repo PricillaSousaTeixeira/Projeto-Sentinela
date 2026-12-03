@@ -112,3 +112,23 @@ Todas as atividades foram realizadas excluisivamente em máquinas virtuais próp
 
 Este projeto tem finalidade educacional e demonstra procedimentos básicos de reconhecimento, auditoria de autenticação
 e análise de registros de segurança
+
+## 8. Evidências do Projeto
+
+As capturas de tela abaixo documentam as principais etapas da auditoria de segurança SSH realizada no laboratório.
+
+### 8.1 Reconhecimento de rede com Nmap
+
+![Reconhecimento Nmap](images/01-nmap-reconhecimento.png)
+
+### 8.2 Auditoria SSH com Medusa
+
+![Auditoria SSH com Medusa](images/02-medusa-auditoria-ssh.png)
+
+### 8.3 Registros de falhas de autenticação SSH
+
+![Logs de falhas SSH](images/03-logs-falhas-ssh.png)
+
+### 8.4 Repositório do Projeto Sentinela
+
+![Repositório GitHub](images/04-github-repositorio.png)
