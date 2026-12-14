@@ -5,7 +5,7 @@
 
 O projeto Sentinela é um labolatório prático de cibersegurança desenvolvido co Kali Linux e Metasplitable 2.
 
-o Objetivo é idenfiticar servicços expostos, relaizar uma auditoria controla de autenticação SSH e analisar os
+O objetivo é idenfiticar serviços expostos, realizar uma auditoria controlada de autenticação SSH e analisar os
 registros gerados pelo servidor durante tentativas malsucedidas de acesso.
 
 ## 2. Objetos 
